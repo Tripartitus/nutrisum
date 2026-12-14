@@ -2,6 +2,8 @@
 
 nutrisum is a small Android app about everyday biological health. It turns the Everyday Biological Health & Maintenance Manual into short, visual chapters about food, the gut, immunity, infection, hormones, sleep, movement and recovery.
 
+Version 1.5.7 gives the app a new icon: a red heart with a soft shadow and a warm glow on a deep, fluid background.
+
 Version 1.5.6 fixes the in-app update download: Settings → App updates now downloads the APK, checks it and opens the Android installer. It also adds a new app icon, a red heart with a pulse on black.
 
 Version 1.5.5 added **Kodexen**, a knowledge library with 13 chapters from *Den eviga akashiska kodexen* by Oscar Augustin. Each chapter has a short text, key points, a practical protocol where the book gives one, the book's tables and a safety line. The library is searchable and works offline.
@@ -32,12 +34,12 @@ nutrisum is an educational reference, not medical care. In Sweden, call 1177 for
 
 The APK is signed and installs over older versions without losing your data. The app ID is `com.everydaybody.app`.
 
-1. Download `everyday-body-1.5.6.apk` from the latest release.
+1. Download `everyday-body-1.5.7.apk` from the latest release.
 2. Open the file on the phone.
 3. If Android asks, allow installs from the app you used to open the file.
 4. Open nutrisum.
 
-In-app updates come from [Tripartitus/everyday-body-updates](https://github.com/Tripartitus/everyday-body-updates). Open Settings → App updates → Check for updates. If you are on 1.5.5, install 1.5.6 by hand one time; the download in 1.5.5 does not work.
+In-app updates come from [Tripartitus/everyday-body-updates](https://github.com/Tripartitus/everyday-body-updates). Open Settings → App updates → Check for updates. If you are on 1.5.5, install the latest file by hand one time; the download in 1.5.5 does not work.
 
 Made by Cabelotus. The Kodex text is by Oscar Augustin.
 
