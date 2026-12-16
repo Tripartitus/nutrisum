@@ -2,7 +2,9 @@
 
 nutrisum is a small Android app about everyday biological health. It turns the Everyday Biological Health & Maintenance Manual into short, visual chapters about food, the gut, immunity, infection, hormones, sleep, movement and recovery.
 
-Version 1.5.7 gives the app a new icon: a red heart with a soft shadow and a warm glow on a deep, fluid background.
+Version 1.5.8 adds a **pulse scan**. Put your fingertip over the rear camera and flash, hold still for 30 seconds, and the app shows a live pulse wave and your pulse as beats per minute with a quality label: good, fair or poor. A good or fair reading can be saved with the date and time, and past readings appear in a short history marked "Puls". The scan asks for the camera permission when you tap Start, keeps the torch on during the scan and turns it off when the scan ends or you cancel. Oxygen and blood pressure need other sensors, so the app measures heart rate only.
+
+Version 1.5.7 gave the app a new icon: a red heart with a soft shadow and a warm glow on a deep, fluid background.
 
 Version 1.5.6 fixes the in-app update download: Settings → App updates now downloads the APK, checks it and opens the Android installer. It also adds a new app icon, a red heart with a pulse on black.
 
@@ -16,7 +18,8 @@ nutrisum is an educational reference, not medical care. In Sweden, call 1177 for
 
 ## Screens
 
-- **Today** — eight daily actions, today's chapter, a recall card and shortcuts.
+- **Today** — eight daily actions, today's chapter, a recall card, a pulse scan card and shortcuts.
+- **Pulse scan** — measure heart rate with the rear camera and flash: a live pulse wave, a 30-second result and a saved history marked "Puls". Heart rate only; the scan is an estimate, not a medical measurement.
 - **Manual** — every chapter, with search and filters.
 - **Kodex** — 13 chapters from *Den eviga akashiska kodexen*, with search, key points and protocols, plus daily habits, weekly counters, a scent guide, food tags and a safety page.
 - **Body** — the eight body systems, each linked to its chapter.
@@ -34,12 +37,12 @@ nutrisum is an educational reference, not medical care. In Sweden, call 1177 for
 
 The APK is signed and installs over older versions without losing your data. The app ID is `com.everydaybody.app`.
 
-1. Download `everyday-body-1.5.7.apk` from the latest release.
+1. Download `everyday-body-1.5.8.apk` from the latest release.
 2. Open the file on the phone.
 3. If Android asks, allow installs from the app you used to open the file.
 4. Open nutrisum.
 
-In-app updates come from [cabelotus/everyday-body-updates](https://github.com/cabelotus/everyday-body-updates). Open Settings → App updates → Check for updates. If you are on 1.5.5, install the latest file by hand one time; the download in 1.5.5 does not work.
+In-app updates come from [Tripartitus/everyday-body-updates](https://github.com/Tripartitus/everyday-body-updates). Open Settings → App updates → Check for updates. If you are on 1.5.5, install the latest file by hand one time; the download in 1.5.5 does not work.
 
 Made by Cabelotus. The Kodex text is by Oscar Augustin.
 
